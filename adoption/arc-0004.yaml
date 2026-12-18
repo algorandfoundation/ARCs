@@ -30,6 +30,10 @@ adoption:
       status: shipped
       evidence: https://github.com/Folks-Finance/algorand-ntt-contracts
       notes: Folks Finance NTT implementation uses ARC-4 interfaces.
+    - name: qwoop
+      status: shipped
+      evidence: https://github.com/qwoopfun/qwoop/blob/fe2dbbb363eb7a4d21e3efc8861167bfd0c5b40c/contracts/smart_contracts/artifacts/qwoop_factory/QwoopFactory.arc56.json
+      notes: Qwoop (fair-launch protocol and trading terminal) exposes its mainnet apps through ARC-4 methods; factory app 3802288143.
 summary:
   blockers: []
   notes: ""

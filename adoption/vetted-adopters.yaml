@@ -23,4 +23,5 @@ dapps-protocols:
   - haystack
   - nfd
   - ntt
+  - qwoop
   - tinyman
