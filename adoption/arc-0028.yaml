@@ -22,6 +22,10 @@ adoption:
       status: shipped
       evidence: https://github.com/Folks-Finance/algorand-ntt-contracts
       notes: Folks Finance NTT implementation uses ARC-28 events.
+    - name: qwoop
+      status: shipped
+      evidence: https://github.com/qwoopfun/qwoop/blob/fe2dbbb363eb7a4d21e3efc8861167bfd0c5b40c/contracts/smart_contracts/qwoop_factory/contract.algo.ts
+      notes: Qwoop mainnet apps emit ARC-28 events (Launched, Deposited, CurveCompleted and more) that its public indexer reads; factory app 3802288143.
 summary:
   blockers: []
   notes: ""
