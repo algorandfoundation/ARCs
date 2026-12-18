@@ -12,7 +12,11 @@ adoption:
       notes: TestNet integration supports ARC-89 metadata fetch and migration.
   tooling: []
   infra: []
-  dapps-protocols: []
+  dapps-protocols:
+    - name: qwoop
+      status: in_progress
+      evidence: https://lora.algokit.io/testnet/transaction/4ZFDEGKFLP4NZ3PO4JUQSITWGF2YIXPFG7VEC4H3IXJZASWLK3FA
+      notes: Launch-factory prototype on TestNet. One app call creates ASA 781672690, writes its ARC-89 metadata (with the ARC-62 flag) through an inner call to the Registry (778764613), makes it immutable and clears the manager. Code at https://github.com/qwoopfun/qwoop/tree/d557306/contracts/prototypes/arc89
 summary:
   blockers: []
   notes: A (beta) TypeScript SDK is available on npm as asa-metadata-registry-sdk
