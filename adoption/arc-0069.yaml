@@ -1,8 +1,24 @@
 arc: 69
 title: ASA Parameters Conventions, Digital Media
 adoption:
-  wallets: []
-  explorers: []
+  wallets:
+    - name: pera
+      status: shipped
+      evidence: https://github.com/perawallet/pera-react-native/blob/c1d5c52638f997ef23e55fb887f8078805448e55/packages/chain-algorand/src/assets/collectible.ts#L21
+      notes: Wallet recognizes ARC-69 collectibles.
+  explorers:
+    - name: allo
+      status: shipped
+      evidence: https://allo.info/asset/3348572976/nft
+      notes: Explorer renders ARC-69 metadata in public UI.
+    - name: lora
+      status: shipped
+      evidence: https://lora.algokit.io/mainnet/asset/3348572976
+      notes: Explorer renders ARC-69 metadata in public UI.
+    - name: pera
+      status: shipped
+      evidence: https://explorer.perawallet.app/asset/3348572976/
+      notes: Explorer renders ARC-69 metadata in public UI.
   tooling: []
   infra: []
   dapps-protocols: []
